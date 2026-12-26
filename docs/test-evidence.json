@@ -1,0 +1,22 @@
+{
+  "passed": 16,
+  "tests": [
+    "test_approval_and_commit",
+    "test_claim_tamper",
+    "test_cli",
+    "test_due_review_revoke",
+    "test_duplicate",
+    "test_expired_candidate",
+    "test_initial",
+    "test_pending",
+    "test_same_claim_different_subject",
+    "test_search",
+    "test_signals",
+    "test_supersede",
+    "test_tasks",
+    "test_validation_review_date",
+    "test_validation_scope",
+    "test_validation_source"
+  ],
+  "data": "Synthetic temporary directories; no real learning records, network calls or credentials."
+}

@@ -1,0 +1,12 @@
+{
+  "type": "concept",
+  "subject": "Fictional retrieval example",
+  "claim": "A retrieval system ranks documents before a generator sees the selected text.",
+  "source": {
+    "doc": "Synthetic demonstration",
+    "version": "1",
+    "page": "1"
+  },
+  "scope": "Synthetic retrieval teaching example only",
+  "review_after": "2000-01-01"
+}

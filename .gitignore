@@ -1,0 +1,7 @@
+memory/
+.demo/
+*.jsonl
+__pycache__/
+.venv/
+.env
+*.sqlite*
